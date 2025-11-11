@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: EDAtools
+Version: 0.1.0
+Summary: A package of tools for Exploratory Data Analysis
+Author: Emiliano Balaguer
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary

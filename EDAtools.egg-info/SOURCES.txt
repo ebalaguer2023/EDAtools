@@ -1,0 +1,8 @@
+setup.py
+EDAtools/EDAtools.py
+EDAtools/__init__.py
+EDAtools.egg-info/PKG-INFO
+EDAtools.egg-info/SOURCES.txt
+EDAtools.egg-info/dependency_links.txt
+EDAtools.egg-info/requires.txt
+EDAtools.egg-info/top_level.txt
